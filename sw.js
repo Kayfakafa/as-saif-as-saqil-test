@@ -1,4 +1,4 @@
-const CACHE_NAME = "saif-saqil-pwa-v3c-indo-installable";
+const CACHE_NAME = "saif-saqil-pwa-v3-orientation";
 const PRECACHE_URLS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", (event) => {
