@@ -1,0 +1,39 @@
+{
+  "name": "السيف الصقيل في تلخيص شرح ابن عقيل",
+  "short_name": "السيف الصقيل",
+  "description": "تطبيق تفاعلي لمراجعة النحو — ١٨ باباً، ٢٧٠ سؤالاً بالتوجيه النحوي، و١٥٨ بطاقة تعليمية لطلاب دفعة الوفاء",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b362a",
+  "theme_color": "#10493a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
